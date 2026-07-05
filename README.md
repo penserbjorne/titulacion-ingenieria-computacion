@@ -35,8 +35,7 @@ disponible en [Overleaf](https://www.overleaf.com).
 ## Enlaces útiles
 
 * [Titulación FI](http://escolar.ingenieria.unam.mx/titulacion/)
-* [Opciones de Titulación](https://www.ingenieria.unam.mx/dimei/opciones_titulacion.php)
-* [Guía para presentar un informe de trabajo profesional como modalidad de titulación](http://escolar.ingenieria.unam.mx/_adicionales/titulacion/GuiaInformeTrabajo2019.pdf)
+* [Instrucciones para presentar un informe de trabajo profesional como modalidad de titulación](https://odin.fi-b.unam.mx/ctyss/otrabajoprof.html)
 
 ## Licenciamiento
 
